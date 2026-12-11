@@ -2,15 +2,15 @@
 schema_version: 1
 
 context:
-  version: "0.10.0"
+  version: "0.11.0"
 
 package:
   name: openfeature-sdk
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/o/openfeature-sdk/openfeature_sdk-${{ version }}.tar.gz
-  sha256: 938c2540bdea4da3b01ef507517ee636f223a35abaaca845c5587e594151b052
+  url: https://files.pythonhosted.org/packages/source/o/openfeature-sdk/openfeature_sdk-${{ version }}.tar.gz
+  sha256: 117bdd8f742bbf9e433816e63f4eaf6db48ab64409855b6d5eb79f686b67e16c
 
 build:
   number: 0
@@ -44,5 +44,5 @@ about:
 
 extra:
   recipe-maintainers:
-    - pb01ka
     - rxm7706
+    - pb01ka
